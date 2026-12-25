@@ -1,0 +1,86 @@
+# Change "repo" to your GitHub username/repository name
+backend:
+  name: github
+  repo: Arunava-Chakraborty/Enlift_Coaching
+  branch: main
+
+# Lets you test the admin on your laptop (works only on localhost)
+local_backend: true
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "blog"
+    label: "Blog"
+    files:
+      - name: "posts"
+        label: "Blog Posts"
+        file: "content/blog.json"
+        fields:
+          - label: "Posts"
+            name: "posts"
+            widget: "list"
+            add_to_top: true
+            summary: "{{fields.date}} | {{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD-MM-YYYY", time_format: false }
+              - { label: "Cover Image (optional)", name: "cover", widget: "image", required: false }
+              - { label: "Short Summary (shown on cards and Google)", name: "excerpt", widget: "text" }
+              - { label: "Content", name: "body", widget: "markdown" }
+
+  - name: "ebooks"
+    label: "E-books"
+    files:
+      - name: "ebooks"
+        label: "E-book Library"
+        file: "content/ebooks.json"
+        fields:
+          - label: "E-books"
+            name: "ebooks"
+            widget: "list"
+            add_to_top: true
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Cover Image (optional)", name: "cover", widget: "image", required: false }
+              - { label: "PDF File", name: "file", widget: "file" }
+
+  - name: "settings"
+    label: "Home Page"
+    files:
+      - name: "settings"
+        label: "Home Page Content"
+        file: "content/settings.json"
+        fields:
+          - { label: "Brand Name", name: "brand", widget: "string" }
+          - { label: "Line above the heading", name: "eyebrow", widget: "string" }
+          - { label: "Main Heading", name: "heroTitle", widget: "string" }
+          - { label: "Introduction", name: "heroText", widget: "text" }
+          - { label: "Main Button Text", name: "ctaText", widget: "string" }
+          - label: "Numbers (trust bar)"
+            name: "stats"
+            widget: "list"
+            summary: "{{fields.value}} {{fields.label}}"
+            fields:
+              - { label: "Value", name: "value", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+          - label: "Programs"
+            name: "programs"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+          - { label: "Who It Is For", name: "audience", widget: "list", field: { label: "Item", name: "item", widget: "string" } }
+          - label: "FAQs"
+            name: "faqs"
+            widget: "list"
+            summary: "{{fields.question}}"
+            fields:
+              - { label: "Question", name: "question", widget: "string" }
+              - { label: "Answer", name: "answer", widget: "text" }
+          - { label: "Contact Email", name: "contactEmail", widget: "string" }
+          - { label: "Phone (optional)", name: "phone", widget: "string", required: false }

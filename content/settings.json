@@ -1,0 +1,72 @@
+{
+  "brand": "Enlift",
+  "eyebrow": "For Class 9-12 and college students | Taught by MNC professionals",
+  "heroTitle": "Build strong coding and computer skills, guided by real IT professionals",
+  "heroText": "Enlift helps Class 9-12 and college students learn programming the right way. Our instructors work in MNCs and bring 6+ years of teaching experience. For 4 years, we have taught 100+ students through live classes, clear concepts and hands-on projects.",
+  "ctaText": "Book a free demo class",
+  "stats": [
+    {
+      "value": "4+",
+      "label": "Years of coaching"
+    },
+    {
+      "value": "100+",
+      "label": "Students taught"
+    },
+    {
+      "value": "6+",
+      "label": "Years of teaching experience"
+    },
+    {
+      "value": "MNC",
+      "label": "Working IT professionals as instructors"
+    }
+  ],
+  "programs": [
+    {
+      "title": "Coding Foundations (Class 9-10)",
+      "description": "Start programming with Python through simple logic, fun exercises and small projects."
+    },
+    {
+      "title": "Computer Science (Class 11-12)",
+      "description": "Clear concepts, regular practice and exam-focused support for Python and SQL in your CS syllabus."
+    },
+    {
+      "title": "Programming for College Students",
+      "description": "Strengthen Python, SQL and problem solving to do better in semesters and coding tests."
+    },
+    {
+      "title": "Projects and Career Guidance",
+      "description": "Build real projects for your portfolio and get guidance on internships and IT careers."
+    }
+  ],
+  "audience": [
+    "Class 9 and 10 students",
+    "Class 11 and 12 Computer Science students",
+    "College students (B.Tech, BCA, B.Sc and more)"
+  ],
+  "faqs": [
+    {
+      "question": "Which students can join Enlift?",
+      "answer": "Our programs are designed for students in Class 9 to 12 and college students who want to learn programming and computer science."
+    },
+    {
+      "question": "Do I need prior coding experience?",
+      "answer": "No. We start from the basics and build up step by step, so beginners can follow comfortably."
+    },
+    {
+      "question": "Who teaches at Enlift?",
+      "answer": "All classes are taught by IT professionals currently working in MNCs, with 6+ years of teaching experience."
+    },
+    {
+      "question": "Can parents talk to the team before joining?",
+      "answer": "Yes. Parents and students can fill in the enquiry form and our team will contact you to answer your questions."
+    },
+    {
+      "question": "Is the demo class really free?",
+      "answer": "Yes. The demo class is free, so you can experience our teaching style before you decide."
+    }
+  ],
+  "contactEmail": "hello@enlift.in",
+  "phone": ""
+}

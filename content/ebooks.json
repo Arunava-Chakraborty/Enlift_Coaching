@@ -1,0 +1,10 @@
+{
+  "ebooks": [
+    {
+      "title": "Enlift Starter Guide",
+      "description": "How to plan your learning, build projects and prepare for IT interviews.",
+      "cover": "",
+      "file": "/uploads/enlift-starter-guide.pdf"
+    }
+  ]
+}

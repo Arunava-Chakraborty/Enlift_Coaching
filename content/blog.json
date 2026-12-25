@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {
+      "title": "How Class 11 and 12 Students Can Get Better at Python",
+      "date": "2026-12-24",
+      "cover": "",
+      "excerpt": "Simple study habits that help Computer Science students understand Python and score better.",
+      "body": "Python in Class 11 and 12 becomes easy when you practise the right way.\n\n## 1. Understand, then memorise\n\nRun every example yourself and change it to see what happens.\n\n## 2. Practise a little every day\n\n- Solve 2 to 3 small programs daily\n- Revise output-based questions\n- Write programs on paper before exams\n\n## 3. Build one small project\n\nA marks calculator or quiz game helps you connect all concepts together.\n\n> Consistency beats last-minute study.\n"
+    },
+    {
+      "title": "5 SQL Queries Every Beginner Should Know",
+      "date": "2026-12-20",
+      "cover": "",
+      "excerpt": "Master these five query patterns and you can answer most everyday data questions at work.",
+      "body": "SQL is the language of data. Start with these patterns.\n\n## 1. Filter rows\n\n```sql\nSELECT name, city FROM students WHERE city = 'Hyderabad';\n```\n\n## 2. Count by group\n\n```sql\nSELECT city, COUNT(*) AS total FROM students GROUP BY city;\n```\n\nPractice each query on a small sample table before moving on.\n"
+    },
+    {
+      "title": "Why Learning From Working Professionals Makes a Difference",
+      "date": "2026-12-15",
+      "cover": "",
+      "excerpt": "What changes when your instructor solves real IT problems every day, and how it helps you prepare for jobs.",
+      "body": "Learning from someone who works in the industry gives you more than theory.\n\n## Real examples\n\nInstructors share how concepts are actually used in projects and teams.\n\n## Current tools\n\nYou learn the tools and practices companies use today.\n\n## Honest career advice\n\nYou get practical guidance on interviews and what employers look for.\n"
+    }
+  ]
+}
