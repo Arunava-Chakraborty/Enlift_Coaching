@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://your-site.netlify.app/sitemap.xml
+Sitemap: https://enlift.netlify.app/sitemap.xml
